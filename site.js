@@ -82,15 +82,20 @@ $('.reel').addEventListener('keydown', e => {
   select(current + (e.key === 'ArrowRight' ? 1 : -1));
   slides[current].focus({preventScroll:true});
 });
-let start;
-$('#inicio').addEventListener('touchstart', e => { start = e.touches[0]; }, {passive:true});
-$('#inicio').addEventListener('touchend', e => {
-  if (!start || e.touches.length) return;
-  const dx = e.changedTouches[0].clientX - start.clientX;
-  const dy = e.changedTouches[0].clientY - start.clientY;
-  if (Math.abs(dx) > Math.max(65, Math.abs(dy)*1.7)) select(current + (dx < 0 ? 1 : -1));
-  start = null;
-}, {passive:true});
+function onSwipe(element, change) {
+  let start;
+  element.addEventListener('touchstart', e => {
+    start = e.touches.length === 1 ? e.touches[0] : null;
+  }, {passive:true});
+  element.addEventListener('touchend', e => {
+    if (!start || e.touches.length) return;
+    const dx = e.changedTouches[0].clientX - start.clientX;
+    const dy = e.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > Math.max(65, Math.abs(dy)*1.7)) change(dx < 0 ? 1 : -1);
+  }, {passive:true});
+}
+onSwipe($('#inicio'), step => select(current + step));
 
 for (const modal of [wait,cinema]) {
   modal.querySelector('.close').onclick = () => modal.close();
@@ -198,3 +203,33 @@ new IntersectionObserver(([entry]) => {
 }).observe($('#inicio'));
 document.addEventListener('visibilitychange',syncMedia);
 reduce.addEventListener('change',syncMedia);
+
+// A etapa atual continua marcada mesmo ao consultar uma versão anterior.
+const milestones = all('.track [role="tab"]');
+const entries = milestones.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+const latest = milestones.findIndex(tab => tab.getAttribute('aria-current') === 'step');
+let selected = latest;
+function showMilestone(index, focusTab = false) {
+  selected = Math.max(0, Math.min(index, milestones.length - 1));
+  milestones.forEach((tab, i) => {
+    const active = selected === i;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    entries[i].hidden = !active;
+  });
+  $('#older').disabled = selected === 0;
+  $('#newer').disabled = selected === milestones.length - 1;
+  if (focusTab) milestones[selected].focus({preventScroll:true});
+}
+milestones.forEach((tab, i) => tab.onclick = () => showMilestone(i));
+$('.track').addEventListener('keydown', event => {
+  const target = {ArrowLeft:selected-1, ArrowRight:selected+1, Home:0, End:milestones.length-1};
+  if (!Object.hasOwn(target,event.key)) return;
+  event.preventDefault();
+  showMilestone(target[event.key],true);
+});
+$('#older').onclick = () => showMilestone(selected-1);
+$('#newer').onclick = () => showMilestone(selected+1);
+all('a[href="#desenvolvimento"]').forEach(link => link.addEventListener('click', () => showMilestone(latest)));
+onSwipe($('.logbook'), step => showMilestone(selected + step));
+showMilestone(latest);

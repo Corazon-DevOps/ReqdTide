@@ -31,6 +31,7 @@
     <a href="#historia">História</a>
     <a href="#cenas">Cenas</a>
     <a href="#jogo">O jogo</a>
+    <a href="#desenvolvimento">Linha do tempo</a>
   </nav>
   <div class="tools">
     <button id="sound" aria-label="Trilha sonora" aria-pressed="false">
@@ -99,7 +100,80 @@
     <h2>Sobreviva à ilha<span>.</span></h2>
     <p>Recolha lenha e fibras, fabrique ferramentas e prepare um abrigo antes de escurecer. Quando os lobos se aproximarem, a luz da lanterna pode abrir caminho.</p>
     <p>Da praia ao Vale do Sal, cada pista recupera um fragmento da noite em que o Horizon afundou.</p>
-    <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
+    <div class="game-actions">
+      <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
+      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.5 em testes <svg><use href="#arr"/></svg></a>
+    </div>
+  </section>
+  <section id="desenvolvimento" aria-labelledby="timeline-title">
+    <div class="eyebrow">Desenvolvimento</div>
+    <div class="heading">
+      <h2 id="timeline-title">Linha do tempo<span>.</span></h2>
+      <div class="steer">
+        <button class="circle" id="older" aria-label="Etapa anterior"><svg><use href="#arr"/></svg></button>
+        <button class="circle" id="newer" aria-label="Próxima etapa"><svg><use href="#arr"/></svg></button>
+      </div>
+    </div>
+    <div class="track" role="tablist" aria-label="Etapas do desenvolvimento">
+      <button role="tab" id="beta-1" aria-controls="ilha" aria-selected="false" tabindex="-1">Beta 1</button>
+      <button role="tab" id="beta-2" aria-controls="memorias" aria-selected="false" tabindex="-1">Beta 2</button>
+      <button role="tab" id="beta-3" aria-controls="abertura" aria-selected="false" tabindex="-1">Beta 3</button>
+      <button role="tab" id="beta-34" aria-controls="rotas" aria-selected="false" tabindex="-1">Beta 3.4</button>
+      <button role="tab" id="beta-35" aria-controls="abrigo" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.5</button>
+      <button role="tab" id="futuro" aria-controls="testes" aria-selected="false" tabindex="-1">A seguir</button>
+    </div>
+    <div class="logbook" aria-live="polite">
+      <article role="tabpanel" id="ilha" aria-labelledby="beta-1" tabindex="0" hidden>
+        <figure><img src="media/caio.webp" loading="lazy" alt="Caio desperta na areia à beira do mar."><figcaption>Prólogo</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 1 <b>Concluída</b></div>
+          <h3>Primeiros passos na ilha</h3>
+          <p>A primeira versão de teste para Windows levou Caio da praia à floresta. Refinamos o mapa e a lanterna, e afastamos os predadores do ponto de chegada.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="memorias" aria-labelledby="beta-2" tabindex="0" hidden>
+        <figure><img src="media/maos.webp" loading="lazy" alt="As mãos de Caio e Lia se separam em meio à tempestade."><figcaption>Prólogo</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 2 <b>Concluída</b></div>
+          <h3>Fragmentos do Horizon</h3>
+          <p>Quatro memórias ligam as pistas da ilha à noite do naufrágio. Também revimos a iluminação e os símbolos do mapa para facilitar a leitura durante a exploração.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="abertura" aria-labelledby="beta-3" tabindex="0" hidden>
+        <figure><img src="media/boia.webp" loading="lazy" alt="Uma boia vermelha balança diante do Horizon."><figcaption>Prólogo</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3 a 3.3 <b>Concluídas</b></div>
+          <h3>Duas luzes</h3>
+          <p>Dead Tide ganhou nome, instalador e uma nova abertura. Antes mesmo de começar a partida, a boia do prólogo surge entre as ondas ao som da trilha original “Duas Luzes”.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="rotas" aria-labelledby="beta-34" tabindex="0" hidden>
+        <figure><img src="media/farol.webp" loading="lazy" alt="O sinal vermelho na costa da ilha."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.4 <b>Concluída</b></div>
+          <h3>O caminho até o rádio</h3>
+          <p>Ao fixar uma missão, a bússola indica o próximo trecho da rota. O mapa considera obstáculos e recalcula o caminho quando Caio sai da trilha.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="abrigo" aria-labelledby="beta-35" tabindex="0">
+        <figure><img src="media/abrigo.webp" loading="lazy" alt="Abrigo de madeira e palha à beira da enseada, iluminado por uma fogueira."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.5 <b>Em testes</b></div>
+          <h3>Um lugar para voltar</h3>
+          <p>Caio já pode fazer uma faca com pedra e galho, pescar na enseada e colher cocos. As ferramentas se desgastam com o uso. Você escolhe o terreno e constrói o abrigo da base ao teto.</p>
+          <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
+        </div>
+      </article>
+      <article role="tabpanel" id="testes" aria-labelledby="futuro" tabindex="0" hidden>
+        <figure><img src="media/horizon.webp" loading="lazy" alt="Caio segura um sinalizador diante do naufrágio."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Próxima etapa <b>Planejada</b></div>
+          <h3>Ajustes em jogo</h3>
+          <p>Vamos conferir o contato do serrote com o tronco, a queda dos cocos e o encaixe das construções no terreno. O download público ainda não tem data definida.</p>
+          <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
+        </div>
+      </article>
+    </div>
   </section>
 </main>
 <footer>
