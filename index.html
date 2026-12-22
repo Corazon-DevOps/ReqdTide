@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#060c0f">
+  <title>Dead Tide — Sobrevivência e terror na ilha</title>
+  <meta name="description" content="Depois do naufrágio do M.V. Horizon, Caio desperta sozinho. Explore a ilha, sobreviva à noite e siga os rastros de Lia. Conheça Dead Tide, em desenvolvimento para PC.">
+  <meta property="og:title" content="Dead Tide — Seis chamadas perdidas">
+  <meta property="og:description" content="Até onde você iria para encontrar sua irmã? Assista ao prólogo e entre na fila de espera.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="/media/capa.jpg">
+  <link rel="icon" href="media/Icone.png">
+  <link rel="preload" as="image" href="media/horizon.webp">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.6" r=".6" fill="currentColor"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3L21 12 6 21Z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20 20 4"/></symbol>
+</svg>
+<header>
+  <a href="#inicio" class="logo" aria-label="Dead Tide, início"><img src="media/Marca.png" alt="Dead Tide"></a>
+  <nav id="menu" aria-label="Principal">
+    <a href="#inicio" aria-current="location">Início</a>
+    <a href="#historia">História</a>
+    <a href="#cenas">Cenas</a>
+    <a href="#jogo">O jogo</a>
+  </nav>
+  <div class="tools">
+    <button id="sound" aria-label="Trilha sonora" aria-pressed="false">
+      <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span id="sound-text">Som off</span>
+    </button>
+    <a class="social" href="https://www.instagram.com/deadtide.game/" target="_blank" rel="noopener" aria-label="Instagram de Dead Tide"><svg><use href="#ig"/></svg></a>
+    <button id="hamburger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section id="inicio" aria-label="Apresentação de Dead Tide">
+    <div class="stage" aria-hidden="true">
+      <div class="shot active"><img src="media/horizon.webp" alt="" fetchpriority="high"><div class="glow"></div></div>
+      <div class="shot"><video preload="none" poster="media/boia.webp" muted playsinline loop src="media/boia.mp4"></video></div>
+      <div class="shot"><video preload="none" poster="media/caio.webp" muted playsinline loop src="media/despertar.mp4"></video></div>
+      <canvas id="rain"></canvas>
+    </div>
+    <div class="pitch">
+      <div class="eyebrow">Sobrevivência <b></b> Terror psicológico</div>
+      <h1 aria-label="Dead Tide"><span></span><i></i></h1>
+      <p>Seis chamadas perdidas. Um naufrágio.<br>Até onde você iria para encontrar sua irmã?</p>
+      <div class="actions">
+        <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
+        <button class="btn outline" data-film="0"><svg><use href="#play"/></svg>Assistir ao prólogo</button>
+      </div>
+    </div>
+    <div class="reel" role="group" aria-label="Cenários de fundo">
+      <div class="slides">
+        <button aria-pressed="true" aria-label="O naufrágio"><img src="media/horizon.webp" alt=""></button>
+        <button aria-pressed="false" aria-label="A luz errada"><img src="media/boia.webp" alt=""></button>
+        <button aria-pressed="false" aria-label="O despertar"><img src="media/caio.webp" alt=""></button>
+      </div>
+      <a class="scroll" href="#historia" aria-label="Rolar para a história"><span>Explorar</span><svg viewBox="0 0 24 24"><path d="m5 6 7 7 7-7m-14 6 7 7 7-7"/></svg></a>
+      <div class="steer">
+        <div class="meter" aria-live="polite"><span>01</span><i></i>03</div>
+        <button id="prev" class="circle" aria-label="Cenário anterior"><svg><use href="#arr"/></svg></button>
+        <button id="next" class="circle" aria-label="Próximo cenário"><svg><use href="#arr"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section id="historia">
+    <img src="media/irmaos.webp" alt="Caio e Lia no convés do Horizon, antes da queda" loading="lazy">
+    <div class="story">
+      <div class="eyebrow">A história</div>
+      <h2>Seis chamadas<br>perdidas<span>.</span></h2>
+      <p>Lia ligou seis vezes. Caio deixou tocar. Horas depois, no convés do M.V. Horizon, ele sentiu a mão da irmã escapar da sua.</p>
+      <p>Ao acordar na praia, Caio ainda está com o punho fechado. Pegadas de botas seguem para a mata. Na alça de uma maleta laranja, ele reconhece o nó duplo que Lia lhe ensinou.</p>
+      <strong>Quem trouxe a maleta até aqui?</strong>
+    </div>
+  </section>
+  <section id="cenas">
+    <div class="eyebrow">Cenas do prólogo</div>
+    <div class="heading">
+      <h2>A última rodada<span>.</span></h2>
+      <button data-film="0" class="watch"><svg><use href="#play"/></svg>Prólogo completo <small>00:48</small></button>
+    </div>
+    <div class="gallery">
+      <button data-film="1"><img loading="lazy" src="media/navio.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span><span class="caption"><small>01</small>A luz errada</span></button>
+      <button data-film="2"><img loading="lazy" src="media/maos.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span><span class="caption"><small>02</small>A separação</span></button>
+      <button data-film="3"><img loading="lazy" src="media/abismo.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span><span class="caption"><small>03</small>O despertar</span></button>
+    </div>
+  </section>
+  <section id="jogo">
+    <div class="eyebrow">O jogo <b></b> PC Windows</div>
+    <h2>Sobreviva à ilha<span>.</span></h2>
+    <p>Recolha lenha e fibras, fabrique ferramentas e prepare um abrigo antes de escurecer. Quando os lobos se aproximarem, a luz da lanterna pode abrir caminho.</p>
+    <p>Da praia ao Vale do Sal, cada pista recupera um fragmento da noite em que o Horizon afundou.</p>
+    <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
+  </section>
+</main>
+<footer>
+  <a class="logo" href="#inicio"><img src="media/Marca.png" alt="Dead Tide"></a>
+  <a href="https://www.instagram.com/deadtide.game/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@deadtide.game</a>
+  <a class="circle" href="#inicio" aria-label="Voltar ao início"><svg><use href="#arr"/></svg></a>
+</footer>
+<dialog id="wait" aria-labelledby="wait-title">
+  <div class="box">
+    <button class="close circle" aria-label="Fechar"><svg><use href="#x"/></svg></button>
+    <div class="eyebrow">Dead Tide</div>
+    <h2 id="wait-title">Jogo em<br>desenvolvimento<span>.</span></h2>
+    <p>O download ainda não está disponível. Para entrar na fila, envie a mensagem abaixo pelo Direct do Instagram.</p>
+    <button id="copy"><span>Quero entrar na fila de espera de Dead Tide!</span><strong aria-live="polite">Copiar</strong></button>
+    <a class="btn red" href="https://ig.me/m/deadtide.game" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Entrar na fila de espera<svg><use href="#arr"/></svg></a>
+    <div class="fallback">Se o Direct não abrir, procure <a href="https://www.instagram.com/deadtide.game/" target="_blank" rel="noopener">@deadtide.game</a></div>
+  </div>
+</dialog>
+<dialog id="cinema" aria-labelledby="film-title">
+  <div class="film">
+    <div class="heading"><div class="eyebrow" id="film-title">Prólogo</div><button class="close circle" aria-label="Fechar vídeo"><svg><use href="#x"/></svg></button></div>
+    <video controls playsinline preload="none" aria-labelledby="film-title"></video>
+    <p hidden role="alert">O vídeo não carregou. <a href="media/prologo.mp4">Abrir o prólogo completo</a></p>
+  </div>
+</dialog>
+<audio loop preload="none" src="media/duas-luzes.mp3"></audio>
+</body>
+</html>
