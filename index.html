@@ -102,7 +102,7 @@
     <p>Da praia ao Vale do Sal, cada pista recupera um fragmento da noite em que o Horizon afundou.</p>
     <div class="game-actions">
       <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
-      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.5 em testes <svg><use href="#arr"/></svg></a>
+      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.8 em testes <svg><use href="#arr"/></svg></a>
     </div>
   </section>
   <section id="desenvolvimento" aria-labelledby="timeline-title">
@@ -119,7 +119,10 @@
       <button role="tab" id="beta-2" aria-controls="memorias" aria-selected="false" tabindex="-1">Beta 2</button>
       <button role="tab" id="beta-3" aria-controls="abertura" aria-selected="false" tabindex="-1">Beta 3</button>
       <button role="tab" id="beta-34" aria-controls="rotas" aria-selected="false" tabindex="-1">Beta 3.4</button>
-      <button role="tab" id="beta-35" aria-controls="abrigo" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.5</button>
+      <button role="tab" id="beta-35" aria-controls="abrigo" aria-selected="false" tabindex="-1">Beta 3.5</button>
+      <button role="tab" id="beta-36" aria-controls="grutas" aria-selected="false" tabindex="-1">Beta 3.6</button>
+      <button role="tab" id="beta-37" aria-controls="oceano" aria-selected="false" tabindex="-1">Beta 3.7</button>
+      <button role="tab" id="beta-38" aria-controls="pouso" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.8</button>
       <button role="tab" id="futuro" aria-controls="testes" aria-selected="false" tabindex="-1">A seguir</button>
     </div>
     <div class="logbook" aria-live="polite">
@@ -155,12 +158,36 @@
           <p>Ao fixar uma missão, a bússola indica o próximo trecho da rota. O mapa considera obstáculos e recalcula o caminho quando Caio sai da trilha.</p>
         </div>
       </article>
-      <article role="tabpanel" id="abrigo" aria-labelledby="beta-35" tabindex="0">
+      <article role="tabpanel" id="abrigo" aria-labelledby="beta-35" tabindex="0" hidden>
         <figure><img src="media/abrigo.webp" loading="lazy" alt="Abrigo de madeira e palha à beira da enseada, iluminado por uma fogueira."><figcaption>Arte conceitual</figcaption></figure>
         <div class="entry">
-          <div class="phase">Beta 3.5 <b>Em testes</b></div>
-          <h3>Um lugar para voltar</h3>
+          <div class="phase">Beta 3.5 <b>Concluída</b></div>
+          <h3>Da base ao teto</h3>
           <p>Caio já pode fazer uma faca com pedra e galho, pescar na enseada e colher cocos. As ferramentas se desgastam com o uso. Você escolhe o terreno e constrói o abrigo da base ao teto.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="grutas" aria-labelledby="beta-36" tabindex="0" hidden>
+        <figure><img src="media/farol.webp" loading="lazy" alt="Luz vermelha na costa da ilha."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.6 <b>Concluída</b></div>
+          <h3>As marcas de Água Fria</h3>
+          <p>Nas cavernas da Serra do Cobre, Caio encontra um pedido de socorro gravado na pedra. Anne procura Geovane. Três bilhetes mencionam JAS. Um deles descreve duas luzes no mar.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="oceano" aria-labelledby="beta-37" tabindex="0" hidden>
+        <figure><img src="media/abismo.webp" loading="lazy" alt="Cena subaquática do naufrágio."><figcaption>Prólogo</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.7 <b>Concluída</b></div>
+          <h3>Mar aberto</h3>
+          <p>Caio pode construir um barco, pescar em alto-mar e mergulhar até três cruzeiros afundados. No Aurora, a 31 metros de profundidade, as bolhas indicam onde recuperar o fôlego. Na volta, há um tubarão à espreita.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="pouso" aria-labelledby="beta-38" tabindex="0">
+        <figure><img src="media/abrigo.webp" loading="lazy" alt="Abrigo e fogueira na enseada."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.8 <b>Em testes</b></div>
+          <h3>Um lugar para voltar</h3>
+          <p>Depois do mergulho, Caio precisa se aquecer. A febre pode chegar antes do amanhecer. Ervas violetas ajudam a tratá-la. Agora é possível salvar na cama ou na rede. Também estamos testando novas braçadas e a mira livre do arco.</p>
           <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
         </div>
       </article>
@@ -169,7 +196,7 @@
         <div class="entry">
           <div class="phase">Próxima etapa <b>Planejada</b></div>
           <h3>Ajustes em jogo</h3>
-          <p>Vamos conferir o contato do serrote com o tronco, a queda dos cocos e o encaixe das construções no terreno. O download público ainda não tem data definida.</p>
+          <p>Vamos conferir as braçadas de Caio, a trajetória das flechas e a retomada da partida em cada abrigo. O download público ainda não tem data definida.</p>
           <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
         </div>
       </article>

@@ -219,6 +219,10 @@ function showMilestone(index, focusTab = false) {
   });
   $('#older').disabled = selected === 0;
   $('#newer').disabled = selected === milestones.length - 1;
+  const track = milestones[selected].parentElement;
+  const tab = milestones[selected];
+  track.scrollLeft += tab.getBoundingClientRect().left - track.getBoundingClientRect().left
+    + (tab.offsetWidth - track.clientWidth) / 2;
   if (focusTab) milestones[selected].focus({preventScroll:true});
 }
 milestones.forEach((tab, i) => tab.onclick = () => showMilestone(i));

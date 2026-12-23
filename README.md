@@ -1,4 +1,4 @@
-# Dead Tide • Site de apresentação 1.1
+# Dead Tide • Site de apresentação 1.2
 
 Página estática em português para a campanha “Seis chamadas perdidas”. A arte de capa é conceitual, criada com IA. Os vídeos são do prólogo do jogo. A página não contém o executável ou os arquivos do projeto Unity.
 
@@ -39,13 +39,13 @@ Com Python 3, rode `python -m http.server 5173 --bind 127.0.0.1` e acesse http:/
 
 ## Linha do tempo
 
-O endereço [reqdtide.vercel.app/#desenvolvimento](https://reqdtide.vercel.app/#desenvolvimento) abre a seção da etapa atual. Os marcos resumem as versões do jogo até a Beta 3.5. As versões do site usam a série de tags `site-v`. A linha do tempo é editorial e não consulta o repositório do jogo ao carregar.
+O endereço [reqdtide.vercel.app/#desenvolvimento](https://reqdtide.vercel.app/#desenvolvimento) abre a seção da etapa atual. Os marcos resumem as versões do jogo até a Beta 3.8. As versões do site usam a série de tags `site-v`. A linha do tempo é editorial e não consulta o repositório do jogo ao carregar.
 
 Para publicar uma nova etapa, edite `index.html`.
 
 1. Insira um botão em `.track` e um artigo em `.logbook`, na mesma ordem. O `aria-controls` do botão aponta para o ID do artigo e o `aria-labelledby` do artigo aponta para o ID do botão.
 2. Mova `aria-current="step"`, o texto “Atual” e `aria-selected="true"` para o novo marco. O botão anterior recebe `aria-selected="false"` e `tabindex="-1"`. O atual não precisa de tabindex. Deixe apenas o artigo atual sem `hidden`.
-3. Revise a descrição de cada etapa, o atalho `#current-beta` e a indicação de disponibilidade. Em telas pequenas, agrupe versões anteriores por tema para manter seis marcos legíveis.
+3. Revise a descrição de cada etapa, o atalho `#current-beta` e a indicação de disponibilidade. Em telas pequenas, confira a rolagem horizontal e a visibilidade da versão atual.
 4. Confira clique, setas de navegação, teclas ←, →, Home, End e gesto lateral sobre a imagem. A fila deve continuar abrindo a confirmação antes do Direct. Teste com a preferência de movimento reduzido.
 
 ## Materiais
