@@ -102,7 +102,7 @@
     <p>Da praia ao Vale do Sal, cada pista recupera um fragmento da noite em que o Horizon afundou.</p>
     <div class="game-actions">
       <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
-      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.9 em testes <svg><use href="#arr"/></svg></a>
+      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.10 em testes <svg><use href="#arr"/></svg></a>
     </div>
   </section>
   <section id="desenvolvimento" aria-labelledby="timeline-title">
@@ -123,7 +123,8 @@
       <button role="tab" id="beta-36" aria-controls="grutas" aria-selected="false" tabindex="-1">Beta 3.6</button>
       <button role="tab" id="beta-37" aria-controls="oceano" aria-selected="false" tabindex="-1">Beta 3.7</button>
       <button role="tab" id="beta-38" aria-controls="pouso" aria-selected="false" tabindex="-1">Beta 3.8</button>
-      <button role="tab" id="beta-39" aria-controls="caca" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.9</button>
+      <button role="tab" id="beta-39" aria-controls="caca" aria-selected="false" tabindex="-1">Beta 3.9</button>
+      <button role="tab" id="beta-310" aria-controls="bruma" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.10</button>
       <button role="tab" id="futuro" aria-controls="testes" aria-selected="false" tabindex="-1">A seguir</button>
     </div>
     <div class="logbook" aria-live="polite">
@@ -191,12 +192,20 @@
           <p>Depois do mergulho, Caio precisa se aquecer. A febre pode chegar antes do amanhecer. Ervas violetas ajudam a tratá-la. Agora é possível salvar na cama ou na rede. Caio ganhou novas braçadas e a mira livre do arco.</p>
         </div>
       </article>
-      <article role="tabpanel" id="caca" aria-labelledby="beta-39" tabindex="0">
+      <article role="tabpanel" id="caca" aria-labelledby="beta-39" tabindex="0" hidden>
         <figure><img src="media/abismo.webp" loading="lazy" alt="Caio sob a superfície do oceano."><figcaption>Prólogo</figcaption></figure>
         <div class="entry">
-          <div class="phase">Beta 3.9 <b>Em testes</b></div>
+          <div class="phase">Beta 3.9 <b>Concluída</b></div>
           <h3>Entre duas caçadas</h3>
           <p>Na calmaria, Caio mergulha entre cardumes. Longe da enseada, três tubarões patrulham o mar. Em terra, leões e lobos disputam a mata. Com arco e faca, Caio pode conseguir carne para a fogueira e couro para um bornal.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="bruma" aria-labelledby="beta-310" tabindex="0">
+        <figure><img src="media/bruma.webp" loading="lazy" alt="Caio e Bruma de coleira vermelha, lado a lado na mata."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.10 <b>Em testes</b></div>
+          <h3>Fiel Escudeiro</h3>
+          <p>As araras levantam voo. Uma lebre some entre as folhas. Na entrada da trilha, um lobo observa Caio. Com paciência e um pouco de comida, ele conquista a confiança de Bruma. A cada caminhada, o lobo cresce, fareja ervas e aprende a manter os predadores à distância.</p>
           <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
         </div>
       </article>
@@ -205,7 +214,7 @@
         <div class="entry">
           <div class="phase">Próxima etapa <b>Planejada</b></div>
           <h3>Ajustes em jogo</h3>
-          <p>Vamos conferir o movimento do mergulho, a transição para a tempestade e o equilíbrio dos encontros com predadores. O download público ainda não tem data definida.</p>
+          <p>Vamos testar como Bruma acompanha Caio nas cavernas, espera na praia e reage aos predadores da mata. O download público ainda não tem data definida.</p>
           <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
         </div>
       </article>
