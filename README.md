@@ -1,4 +1,4 @@
-# Dead Tide • Site de apresentação 1.4
+# Dead Tide • Site de apresentação 1.5
 
 Página estática em português para a campanha “Seis chamadas perdidas”. A arte de capa é conceitual, criada com IA. Os vídeos são do prólogo do jogo. A página não contém o executável ou os arquivos do projeto Unity.
 
@@ -39,7 +39,7 @@ Com Python 3, rode `python -m http.server 5173 --bind 127.0.0.1` e acesse http:/
 
 ## Linha do tempo
 
-O endereço [reqdtide.vercel.app/#desenvolvimento](https://reqdtide.vercel.app/#desenvolvimento) abre a seção da etapa atual. Os marcos resumem as versões do jogo até a Beta 3.10. As versões do site usam a série de tags `site-v`. A linha do tempo é editorial e não consulta o repositório do jogo ao carregar.
+O endereço [reqdtide.vercel.app/#desenvolvimento](https://reqdtide.vercel.app/#desenvolvimento) abre a seção da etapa atual. Os marcos resumem as versões do jogo até a Beta 3.11. As versões do site usam a série de tags `site-v`. A linha do tempo é editorial e não consulta o repositório do jogo ao carregar.
 
 Para publicar uma nova etapa, edite `index.html`.
 
