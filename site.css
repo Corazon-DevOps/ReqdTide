@@ -279,7 +279,7 @@ dialog::backdrop{background:#010608ce;backdrop-filter:blur(9px)}
 .phase {display:flex;align-items:center;gap:14px;color:#f9f6ee;font-size:clamp(11px,.86vw,16px);letter-spacing:.18em;font-weight:800;text-transform:uppercase}
 .phase b {display:flex;align-items:center;gap:14px;color:#b5c5c8}
 .phase b:before {content:"";width:22px;height:1px;background:currentColor;opacity:.55}
-#retomada .phase b {color:#ff595f}
+#salvados .phase b {color:#ff595f}
 .entry h3 {text-transform:uppercase;margin:.38em 0 0;font:700 clamp(33px,3.6vw,72px)/1 Barlow,sans-serif;letter-spacing:-.014em;text-wrap:balance}
 .entry p {margin:1em 0 0;max-width:34em;font-size:clamp(15px,1.12vw,22px)}
 .entry .watch {margin-top:clamp(15px,1.7vw,40px);gap:14px;min-height:44px;color:#f9f5ef}
@@ -314,7 +314,7 @@ dialog::backdrop{background:#010608ce;backdrop-filter:blur(9px)}
   .phase b:before {width:14px}
 }
 
-@media(max-width:1260px) {
+@media(max-width:1370px) {
   .track {overflow-x:auto;padding:21px 0 5px;scrollbar-width:thin;scrollbar-color:#772129 transparent}
   .track button {flex:1 0 78px;font-size:15px}
 }
