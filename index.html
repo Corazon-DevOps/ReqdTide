@@ -102,7 +102,7 @@
     <p>Da praia ao Vale do Sal, cada pista recupera um fragmento da noite em que o Horizon afundou.</p>
     <div class="game-actions">
       <button class="btn red" data-wait><svg><use href="#down"/></svg>Baixar jogo</button>
-      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.12 em testes <svg><use href="#arr"/></svg></a>
+      <a href="#desenvolvimento" class="watch" id="current-beta">Beta 3.13 em testes <svg><use href="#arr"/></svg></a>
     </div>
   </section>
   <section id="desenvolvimento" aria-labelledby="timeline-title">
@@ -126,7 +126,8 @@
       <button role="tab" id="beta-39" aria-controls="caca" aria-selected="false" tabindex="-1">Beta 3.9</button>
       <button role="tab" id="beta-310" aria-controls="bruma" aria-selected="false" tabindex="-1">Beta 3.10</button>
       <button role="tab" id="beta-311" aria-controls="retomada" aria-selected="false" tabindex="-1">Beta 3.11</button>
-      <button role="tab" id="beta-312" aria-controls="salvados" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.12</button>
+      <button role="tab" id="beta-312" aria-controls="salvados" aria-selected="false" tabindex="-1">Beta 3.12</button>
+      <button role="tab" id="beta-313" aria-controls="cercado" aria-current="step" aria-selected="true"><span>Atual</span>Beta 3.13</button>
       <button role="tab" id="futuro" aria-controls="testes" aria-selected="false" tabindex="-1">A seguir</button>
     </div>
     <div class="logbook" aria-live="polite">
@@ -218,12 +219,20 @@
           <p>No porão do Santa Clara, Caio encontra um cofre vermelho. Dentro dele, uma pistola e uma carabina. Na mata, cinco acertos no alvo preparam Caio para uma escolha. Cruzar o perímetro da fogueira e enfrentar os piratas ou deixar a bandeira vermelha voar por mais uma noite?</p>
         </div>
       </article>
-      <article role="tabpanel" id="salvados" aria-labelledby="beta-312" tabindex="0">
+      <article role="tabpanel" id="salvados" aria-labelledby="beta-312" tabindex="0" hidden>
         <figure><img src="media/abismo.webp" loading="lazy" alt="Caio sob a superfície do mar."><figcaption>Prólogo</figcaption></figure>
         <div class="entry">
-          <div class="phase">Beta 3.12 <b>Em testes</b></div>
+          <div class="phase">Beta 3.12 <b>Concluída</b></div>
           <h3>O que o mar guardou</h3>
           <p>Três naufrágios, seis tesouros. Caio precisa voltar ao fundo para montar o motor do bote e recuperar a A4. Mas a carga que muda sua vida na ilha cabe na palma da mão. Dentro do Santa Clara, um pacote de sementes sobreviveu à travessia.</p>
+        </div>
+      </article>
+      <article role="tabpanel" id="cercado" aria-labelledby="beta-313" tabindex="0">
+        <figure><img src="media/abrigo.webp" loading="lazy" alt="Abrigo de Caio e fogueira na enseada."><figcaption>Arte conceitual</figcaption></figure>
+        <div class="entry">
+          <div class="phase">Beta 3.13 <b>Em testes</b></div>
+          <h3>Do outro lado da cerca</h3>
+          <p>Ao amanhecer, o melão sumiu do cocho. Um javali fareja a terra junto à porteira. Caio agora pode construir cercados na mata ou na enseada, atrair javalis e lebres e acompanhar os filhotes até a idade adulta.</p>
           <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
         </div>
       </article>
@@ -232,7 +241,7 @@
         <div class="entry">
           <div class="phase">Próxima etapa <b>Planejada</b></div>
           <h3>Ajustes em jogo</h3>
-          <p>Vamos testar a visibilidade dos achados no porão, a recarga nas duas câmeras e o tempo entre o plantio e a primeira colheita. O download público ainda não tem data definida.</p>
+          <p>Vamos testar o espaço para construir os cercados, o movimento dos animais e o tempo de crescimento das crias. O download público ainda não tem data definida.</p>
           <button class="watch" data-wait>Entrar na fila de espera <svg><use href="#arr"/></svg></button>
         </div>
       </article>
